@@ -1,0 +1,2 @@
+- [ ] Edit app/Http/Controllers/AuthController.php: Change 'pelamar' to 'applicant' in the switch case
+- [ ] Edit resources/views/Layouts/Navbar.blade.php: Change role checks from 'pelamar' to 'applicant' and 'perekrut' to 'recruitment', and update href paths to match routes (/admin/dashboard, /recruitment/dashboard, /applicant/dashboard)
